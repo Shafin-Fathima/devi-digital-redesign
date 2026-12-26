@@ -184,6 +184,48 @@
       .contact-buttons .btn { width:100%; }
       .footer-inner { align-items:flex-start; flex-direction:column; }
     }
+    
+/* Real wedding photos for the gallery */
+.gallery-tile:nth-child(1) {
+    background:
+        linear-gradient(180deg, transparent 55%, rgba(13,36,30,.75)),
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85")
+        center / cover no-repeat;
+}
+
+.gallery-tile:nth-child(2) {
+    background:
+        linear-gradient(180deg, transparent 55%, rgba(13,36,30,.75)),
+        url("https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=85")
+        center / cover no-repeat;
+}
+
+.gallery-tile:nth-child(3) {
+    background:
+        linear-gradient(180deg, transparent 55%, rgba(13,36,30,.75)),
+        url("https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1000&q=85")
+        center / cover no-repeat;
+}
+
+.gallery-tile:nth-child(4) {
+    background:
+        linear-gradient(180deg, transparent 55%, rgba(13,36,30,.75)),
+        url("https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1000&q=85")
+        center / cover no-repeat;
+}
+
+.gallery-tile:nth-child(5) {
+    background:
+        linear-gradient(180deg, transparent 55%, rgba(13,36,30,.75)),
+        url("https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=1000&q=85")
+        center / cover no-repeat;
+}
+
+/* Remove the decorative shapes over the photos */
+.gallery-tile::before {
+    content: none;
+}
+    
   </style>
 </head>
 <body>
